@@ -1,6 +1,17 @@
 {
   "submitted-articles": [
     {
+      "title": "Computing Tipping Points in Energy System Design via Bilevel Optimization",
+      "year": 2026,
+      "authors": "Jonas Alker, Marc E. Pfetsch, Martin Schmidt",
+      "preprints": [
+        {
+          "title": "arXiv",
+          "link": "https://arxiv.org/abs/2612.14759"
+        }
+      ]
+    },
+    {
       "title": "Explaining First-Stage Decisions of Two-Stage Stochastic Programs: Modeling, Reformulations and Solution Methods",
       "year": 2026,
       "authors": "Adrien Belfer, Luce Brotcorne, Marius Roland",
