@@ -10,21 +10,9 @@ title: "Home"
     </h2>
 
     <p>
-        I am a CNRS researcher working on mathematical optimization at the LIRMM
-        in Montpellier (France). I received my PhD in Operations Research from
-        the University of Bologna in 2023, under the supervision of Michele
-        Monaci and Enrico Malaguti. My doctoral research focused on optimization
-        problems under uncertainty, with a particular emphasis on robust
-        optimization. In 2024, I was awarded the EURO Best Dissertation Award by
-        the Association of European Operational Research Societies. I then
-        worked as a postdoctoral researcher at the University of Trier (Germany)
-        in the working group of Martin Schmidt.
-    </p>
-
-    <p>
         My research focuses on the development of algorithms for complex
         decision-making problems involving uncertainty and multiple
-        decision-makers. I aim to design generic approaches applicable to broad
+        decision-makers. I aim to design general approaches applicable to broad
         classes of problems, which can be adapted to specific real-world
         scenarios.
     </p>
@@ -38,10 +26,13 @@ title: "Home"
 
 </div>
 
-<section class="idol-feature" aria-labelledby="idol-heading">
-    <div class="idol-heading">
-        <span class="idol-eyebrow">Research software</span>
-        <h3 id="idol-heading">idol <span>A C++ framework for optimization</span></h3>
+<section class="software-feature" aria-labelledby="idol-heading">
+    <div class="software-heading">
+        <span class="software-eyebrow">Research software</span>
+        <div class="software-brand">
+            <img class="software-logo" src="{{ '/assets/images/software/idol.png' | relative_url }}" width="48" height="48" alt="" loading="lazy" decoding="async">
+            <h3 id="idol-heading">idol <span>A C++ framework for optimization</span></h3>
+        </div>
     </div>
 
     <p>
@@ -49,8 +40,8 @@ title: "Home"
         optimization by combining decomposition methods.
     </p>
 
-    <div class="idol-code">
-        <div class="idol-code-heading"><span>Compose your algorithm</span><span>C++</span></div>
+    <div class="software-code">
+        <div class="software-code-heading"><span>Compose your algorithm</span><span>C++</span></div>
         <pre tabindex="0" role="region" aria-label="C++ branch-and-price example"><code class="language-cpp">const auto branch_and_price =
     branch_and_bound + column_generation;
 
@@ -58,12 +49,40 @@ model.use(branch_and_price);
 model.optimize();</code></pre>
     </div>
 
-    <nav class="idol-links" aria-label="idol resources">
-        <a href="/idol" class="idol-link-primary" target="_blank" rel="noopener">Documentation <span aria-hidden="true">↗</span></a>
+    <nav class="software-links" aria-label="idol resources">
+        <a href="/idol" class="software-link-primary" target="_blank" rel="noopener">Documentation <span aria-hidden="true">↗</span></a>
         <a href="/idol/examples.html" target="_blank" rel="noopener">Examples <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/hlefebvr/idol" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
 
+</section>
+
+<section class="software-feature beers-feature" aria-labelledby="beers-heading">
+    <div class="software-heading">
+        <span class="software-eyebrow">Research software</span>
+        <div class="software-brand">
+            <img class="software-logo" src="{{ '/assets/images/software/beers.svg' | relative_url }}" width="48" height="48" alt="" loading="lazy" decoding="async">
+            <h3 id="beers-heading">BEERS <span>Bilevel Exact and Extensible Research Solver</span></h3>
+        </div>
+    </div>
+
+    <p>
+        Solve linear bilevel optimization problems with a solver built on HiGHS.
+        BEERS branches directly on complementarity conditions, avoiding big-M constants.
+    </p>
+
+    <div class="software-code">
+        <div class="software-code-heading"><span>Solve a bilevel problem</span><span>CLI</span></div>
+        <pre tabindex="0" role="region" aria-label="BEERS command-line example"><code class="language-bash">./build/bin/beers -i path/to/instance -t 300</code></pre>
+    </div>
+
+    <p>Together with Thomas Kleinert and Martin Schmidt</p>
+
+    <nav class="software-links" aria-label="BEERS resources">
+        <a href="https://beers-solver.com/" class="software-link-primary" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+        <a href="https://beers-solver.com/how-its-brewed/" target="_blank" rel="noopener">How it works <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/thkleinert/Beers" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
 </section>
 
 {% include fundings.html %}

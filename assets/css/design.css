@@ -283,11 +283,11 @@ pre {
 }
 
 .home-page .research-map { margin: 1rem 0 0; }
-.home-page > .idol-feature,
+.home-page > .software-feature,
 .home-page > .education-section { margin: 0; }
 
 /* Featured research software. */
-.idol-feature {
+.software-feature {
     margin: 2rem 0;
     padding: 1.5rem;
     border: 1px solid #dce7ed;
@@ -295,7 +295,7 @@ pre {
     background: linear-gradient(135deg, #eff8f7, #f6f9fc 65%, #fff);
 }
 
-.idol-eyebrow {
+.software-eyebrow {
     color: #397e7b;
     font-size: 0.65rem;
     font-weight: 700;
@@ -303,7 +303,29 @@ pre {
     text-transform: uppercase;
 }
 
-.idol-heading h3 {
+.software-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-top: 0.6rem;
+}
+
+.software-logo {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.software-brand h3 { min-width: 0; }
+.software-feature.beers-feature {
+    border-color: #e8dfce;
+    background: linear-gradient(135deg, #fff8e9, #faf9f6 65%, #fff);
+}
+.beers-feature .software-eyebrow { color: #896322; }
+.beers-feature .software-heading h3 { color: #896322; }
+
+.software-heading h3 {
     margin-top: 0.35rem;
     color: #1f5c88;
     font-size: 2.25rem;
@@ -312,7 +334,7 @@ pre {
     line-height: 1.2;
 }
 
-.idol-heading h3 span {
+.software-heading h3 span {
     display: block;
     margin-top: 0.4rem;
     color: #243b53;
@@ -322,14 +344,14 @@ pre {
     line-height: 1.4;
 }
 
-#content .idol-feature > p {
+#content .software-feature > p {
     margin: 0.8rem 0 1.2rem;
     color: #465b70;
     font-size: 0.9rem;
     text-align: left;
 }
 
-.idol-code {
+.software-code {
     overflow: hidden;
     border: 1px solid #dfe8ee;
     border-radius: 0.75rem;
@@ -337,7 +359,7 @@ pre {
     box-shadow: 0 3px 12px #243b5305;
 }
 
-.idol-code-heading {
+.software-code-heading {
     display: flex;
     justify-content: space-between;
     gap: 1rem;
@@ -349,7 +371,7 @@ pre {
     font-weight: 700;
 }
 
-#content .idol-code pre {
+#content .software-code pre {
     margin: 0;
     padding: 1rem;
     border: 0;
@@ -362,23 +384,23 @@ pre {
     overflow-x: auto;
 }
 
-.idol-code pre:focus-visible { outline: 2px solid #7dadd3; outline-offset: -2px; }
+.software-code pre:focus-visible { outline: 2px solid #7dadd3; outline-offset: -2px; }
 
-.idol-code code, .idol-code code.hljs {
+.software-code code, .software-code code.hljs {
     display: block;
     padding: 0;
     background: transparent;
     font-size: inherit;
 }
 
-.idol-links {
+.software-links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: 1.1rem;
 }
 
-#content .idol-links a {
+#content .software-links a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -395,19 +417,19 @@ pre {
     transition: background 160ms ease, border-color 160ms ease;
 }
 
-#content .idol-links a:hover { background: #edf3f8; border-color: #9db7cb; }
-#content .idol-links .idol-link-primary { background: #1f5c88; border-color: #1f5c88; color: #fff; }
-#content .idol-links .idol-link-primary:hover { background: #17496e; }
-.idol-links a:focus-visible { outline: 3px solid #7dadd3; outline-offset: 3px; }
+#content .software-links a:hover { background: #edf3f8; border-color: #9db7cb; }
+#content .software-links .software-link-primary { background: #1f5c88; border-color: #1f5c88; color: #fff; }
+#content .software-links .software-link-primary:hover { background: #17496e; }
+.software-links a:focus-visible { outline: 3px solid #7dadd3; outline-offset: 3px; }
 
 @media (max-width: 480px) {
-    .idol-feature { padding: 1rem; }
-    .idol-links a { flex: 1 1 auto; }
-    #content .idol-code pre { padding: 0.8rem; font-size: 0.7rem; }
+    .software-feature { padding: 1rem; }
+    .software-links a { flex: 1 1 auto; }
+    #content .software-code pre { padding: 0.8rem; font-size: 0.7rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #content .idol-links a { transition: none; }
+    #content .software-links a { transition: none; }
 }
 
 /* Funding awards use the same compact institutional cards as education. */
