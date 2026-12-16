@@ -2,6 +2,7 @@
   "submitted-articles": [
     {
       "title": "Computing Tipping Points in Energy System Design via Bilevel Optimization",
+      "research-fields": ["bilevel"],
       "year": 2026,
       "authors": "Jonas Alker, Marc E. Pfetsch, Martin Schmidt",
       "preprints": [
@@ -13,6 +14,7 @@
     },
     {
       "title": "Explaining First-Stage Decisions of Two-Stage Stochastic Programs: Modeling, Reformulations and Solution Methods",
+      "research-fields": ["uncertainty", "bilevel", "explainability"],
       "year": 2026,
       "authors": "Adrien Belfer, Luce Brotcorne, Marius Roland",
       "preprints": [
@@ -24,6 +26,7 @@
     },
     {
       "title": "Affine Decision Rules for Robust Optimization with Decision-Dependent Information Discovery",
+      "research-fields": ["uncertainty"],
       "year": 2026,
       "authors": "Ugur Karabas and Michaël Poss",
       "preprints": [
@@ -39,6 +42,7 @@
     },
     {
       "title": "On the Convergence of Column-and-Constraint Generation Algorithms in Two-Stage Robust Optimization",
+      "research-fields": ["uncertainty"],
       "year": 2026,
       "preprints": [
         {
@@ -49,6 +53,7 @@
     },
     {
       "title": "Calmness of the Solution-Set Mapping for Linear Bilevel and Pricing Problems",
+      "research-fields": ["bilevel"],
       "authors": "Martin Schmidt, Anton Svensson and Johannes Thürauf",
       "year": 2026,
       "preprints": [
@@ -60,6 +65,7 @@
     },
     {
       "title": "Robust Bilevel Optimization with a Wait-and-See Follower: A Column-and-Constraint Generation Approach",
+      "research-fields": ["uncertainty", "bilevel"],
       "authors": "Johannes Thürauf",
       "year": 2026,
       "preprints": [
@@ -71,6 +77,7 @@
     },
     {
       "title": "Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization",
+      "research-fields": ["uncertainty"],
       "authors": "Martin Schmidt, Simon Stevens and Johannes Thürauf",
       "year": 2026,
       "preprints": [
@@ -83,6 +90,7 @@
     {
       "code": "AN",
       "title": "A One-Extra Player Reduction of GNEPs to NEPs",
+      "research-fields": ["games"],
       "authors": "David Salas and Martin Schmidt",
       "year": 2025,
       "preprints": [
@@ -98,6 +106,7 @@
     {
       "code": "AM",
       "title": "A Dantzig-Wolfe Single-Level Reformulation for Mixed-Integer Bilevel Optimization: Exact and Heuristic Approaches",
+      "research-fields": ["bilevel"],
       "authors": "Martin Schmidt",
       "year": 2025,
       "preprints": [
@@ -113,6 +122,7 @@
     {
       "code": "AL",
       "title": "Solving Decision-Dependent Robust Problems as Bilevel Optimization Problems",
+      "research-fields": ["uncertainty", "bilevel"],
       "authors": "Martin Schmidt, Simon Stevens, Johannes Thürauf",
       "year": 2025,
       "preprints": [
@@ -132,6 +142,7 @@
     {
       "code": "AJ",
       "title": "Exact Augmented Lagrangian Duality for Nonconvex Mixed-Integer Nonlinear Optimization",
+      "research-fields": [],
       "authors": "Martin Schmidt",
       "year": 2024,
       "preprints": [
@@ -149,6 +160,7 @@
     {
       "code": "AI",
       "title": "On Coupling Constraints in Pessimistic Linear Bilevel Optimization",
+      "research-fields": ["bilevel"],
       "authors": "Dorothee Henke, Martin Schmidt and Johannes Thürauf",
       "year": 2026,
       "published": [
@@ -174,6 +186,7 @@
     {
       "code": "AH",
       "title": "Computing Weak Counterfactual Explanations for Linear Optimization: A New Class of Bilevel Models and a Tailored Penalty Alternating Direction Method",
+      "research-fields": ["explainability", "bilevel"],
       "authors": "Martin Schmidt",
       "year": 2026,
       "published": [
@@ -195,6 +208,7 @@
     {
       "code": "AE",
       "title": "Column Generation in Column-and-Constraint Generation for Adjustable Robust Optimization with Interdiction-Type Linking Constraints",
+      "research-fields": ["uncertainty"],
       "authors": "Martin Schmidt, Johannes Thürauf",
       "year": 2026,
       "published": [
@@ -216,6 +230,7 @@
     {
       "code": "AD",
       "title": "Exact Approaches for Convex Adjustable Robust Optimization",
+      "research-fields": ["uncertainty"],
       "authors": "Enrico Malaguti, Michele Monaci",
       "year": 2025,
       "doi": "10.1007/s10107-025-02311-3",
@@ -238,6 +253,7 @@
     {
       "code": "AK",
       "title": "Remarks on: <i>A Lagrangian dual method for two-stage robust optimization with binary uncertainties</i>",
+      "research-fields": ["uncertainty"],
       "authors": "Anirudh Subramanyam",
       "year": 2025,
       "doi": "10.1007/s11081-025-10015-y",
@@ -260,6 +276,7 @@
     {
       "code": "AF",
       "title": "On Coupling Constraints in Linear Bilevel Optimization",
+      "research-fields": ["bilevel"],
       "authors": "Dorothee Henke, Martin Schmidt, Johannes Thürauf",
       "year": 2024,
       "doi": "10.1007/s11590-024-02156-3",
@@ -286,6 +303,7 @@
     {
       "code": "AC",
       "title": "Adjustable Robust Optimization with Discrete Uncertainty",
+      "research-fields": ["uncertainty"],
       "authors": "Enrico Malaguti, Michele Monaci",
       "year": 2023,
       "status": "Published",
@@ -308,6 +326,7 @@
     },
     {
       "title": "Adjustable Robust Optimization with Nonlinear Recourse",
+      "research-fields": ["uncertainty"],
       "year": 2023,
       "doi": "10.1007/s10288-023-00557-1",
       "published": [
@@ -321,6 +340,7 @@
     {
       "code": "AB",
       "title": "Adjustable Robust Optimization with Objective Uncertainty",
+      "research-fields": ["uncertainty"],
       "authors": "Boris Detienne, Enirco Malaguti, Michele Monaci",
       "year": 2023,
       "doi": "10.1016/j.ejor.2023.06.042",
@@ -343,6 +363,7 @@
     {
       "code": "AA",
       "title": "A Two-Stage Robust Approach for the Weighted Number of Tardy Jobs with Objective Uncertainty",
+      "research-fields": ["uncertainty"],
       "authors": "François Clautiaux, Boris Detienne",
       "year": 2022,
       "doi": "10.1007/s10951-022-00775-1",
