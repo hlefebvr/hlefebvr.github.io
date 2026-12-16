@@ -1,6 +1,6 @@
 <div class="research-map">
     <div class="research-map-overview">
-        <span class="research-map-eyebrow">Connected research areas</span>
+        <span class="research-map-eyebrow" id="research-map-help">Click a circle or an overlap to explore the papers.</span>
         <svg class="research-map-diagram" viewBox="270 0 480 455" role="group" aria-labelledby="research-map-title research-map-desc">
             <title id="research-map-title">Four overlapping fields of research</title>
             <desc id="research-map-desc">Explainability sits above and overlaps optimization under uncertainty and bilevel optimization. Game theory sits below and overlaps those same two fields, without overlapping explainability. Select a circle or an intersection to show related papers below.</desc>
@@ -35,18 +35,22 @@
                 </g>
             </g>
         </svg>
-        <p class="research-map-hint" id="research-map-help">Click a circle or an overlap to explore the papers.<br>With a keyboard: Enter selects a field; Shift + Enter combines fields.</p>
     </div>
     <p class="research-map-status" role="status" aria-live="polite" aria-atomic="true"></p>
     <section id="research-results" class="research-results" aria-labelledby="research-results-title" hidden>
         <h4 id="research-results-title"></h4>
-        <ul class="research-papers">
-        {% assign research_papers = site.data.publications.submitted-articles | concat: site.data.publications.journal-articles | sort: 'year' | reverse %}
+        <p class="research-description"></p>
+        {% assign research_groups = 'submitted-articles,journal-articles' | split: ',' %}
+        {% for group in research_groups %}
+        <section class="research-paper-group" hidden>
+            <h5>{% if group == 'submitted-articles' %}Preprints{% else %}Published papers{% endif %}</h5>
+            <ul class="research-papers">
+        {% assign research_papers = site.data.publications[group] | sort: 'year' | reverse %}
         {% for paper in research_papers %}
             {% if paper.research-fields.size > 0 %}
             <li data-fields="{{ paper.research-fields | join: ' ' }}" hidden>
                 <div class="paper-title">{{ paper.title }}</div>
-                <p class="research-paper-meta">{{ paper.year }}{% if paper.authors %} · With {{ paper.authors }}{% endif %}</p>
+                <p class="research-paper-meta">{{ paper.year }} · {% if paper.published %}Published{% else %}Preprint{% endif %}{% if paper.authors %} · With {{ paper.authors }}{% endif %}</p>
                 <div class="paper-links">
                 {% for location in paper.published %}
                     <a href="{{ location.link }}" class="preprint-link preprint-link-published" target="_blank" rel="noopener">{{ location.title }}</a>
@@ -58,7 +62,9 @@
             </li>
             {% endif %}
         {% endfor %}
-        </ul>
+            </ul>
+        </section>
+        {% endfor %}
         <p class="research-empty" hidden>No papers listed at this intersection yet.</p>
         <nav class="software-links" aria-label="All publications">
             <a class="software-link-primary" href="{{ '/publications.html' | relative_url }}">To my publications <span aria-hidden="true">→</span></a>
