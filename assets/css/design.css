@@ -658,6 +658,7 @@ pre {
 .research-area text {
     fill: var(--research-ink);
     text-anchor: middle;
+    dominant-baseline: central;
     font-size: 15px;
     font-weight: 700;
 }
