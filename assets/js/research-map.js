@@ -6,6 +6,8 @@
         const results = map.querySelector('.research-results');
         const status = map.querySelector('.research-map-status');
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const mobileSelect = map.querySelector('#research-mobile-select');
+        map.querySelector('.research-mobile-controls').hidden = false;
         let selected = [];
         let animation;
         const descriptions = {
@@ -37,6 +39,7 @@
         }).map((area) => area.dataset.area);
 
         const select = (fields) => {
+            mobileSelect.value = [...fields].sort().join(' ');
             const previousHeight = results.hidden ? 0 : results.getBoundingClientRect().height;
             if (animation) animation.cancel();
             if (!fields.length) {
@@ -79,6 +82,7 @@
                 ], { duration: 320, easing: 'ease-out' });
             }
         };
+        mobileSelect.addEventListener('change', () => select(mobileSelect.value ? mobileSelect.value.split(' ') : []));
         map.querySelector('.research-map-overview').addEventListener('click', (event) => select(fieldsAt(event)));
         svg.addEventListener('pointermove', (event) => {
             if (event.pointerType !== 'touch') highlight(fieldsAt(event));

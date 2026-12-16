@@ -1,12 +1,32 @@
 ---
 layout: page
 title: "Publications"
+description: "Explore Henri Lefebvre’s publications and preprints in robust optimization, bilevel optimization, explainability, and game theory."
 ---
-
-<h2>Submitted Works and Preprints</h2>
-
-{% include grouped_papers.html articles=site.data.publications.submitted-articles %}
-
-<h2>Published Articles</h2>
-
-{% include grouped_papers.html articles=site.data.publications.journal-articles %}
+<div class="publication-tools" hidden>
+    <label for="publication-search">Search publications</label>
+    <input id="publication-search" type="search" placeholder="Title, author, or year" autocomplete="off" aria-controls="publication-results">
+    <fieldset class="publication-fields">
+        <legend>Research field</legend>
+        <button type="button" data-field="all" aria-pressed="true">All fields</button>
+        <button type="button" data-field="uncertainty" aria-pressed="false">Uncertainty</button>
+        <button type="button" data-field="bilevel" aria-pressed="false">Bilevel</button>
+        <button type="button" data-field="explainability" aria-pressed="false">Explainability</button>
+        <button type="button" data-field="games" aria-pressed="false">Game theory</button>
+    </fieldset>
+    <p class="publication-status" role="status" aria-live="polite"></p>
+</div>
+<div id="publication-results">
+    <section class="publication-section">
+        <h2>Submitted Works and Preprints</h2>
+        {% include grouped_papers.html articles=site.data.publications.submitted-articles %}
+    </section>
+    <section class="publication-section">
+        <h2>Published Articles</h2>
+        {% include grouped_papers.html articles=site.data.publications.journal-articles %}
+    </section>
+</div>
+<p class="publication-empty" hidden>No matching publications. Try another search or research field.</p>
+<p class="citation-status" role="status" aria-live="polite"></p>
+<script src="{{ '/assets/js/bibtex-generator.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>

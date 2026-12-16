@@ -2,6 +2,7 @@
   "submitted-articles": [
     {
       "title": "Computing Tipping Points in Energy System Design via Bilevel Optimization",
+      "bibtex": "@misc{Alker2026Computing,\n  title = {Computing Tipping Points in Energy System Design via Bilevel Optimization},\n  author = {Jonas Alker and Henri Lefebvre and Marc E. Pfetsch and Martin Schmidt},\n  year = {2026},\n  url = {https://arxiv.org/abs/2612.14759}\n}",
       "research-fields": ["bilevel"],
       "year": 2026,
       "authors": "Jonas Alker, Marc E. Pfetsch, Martin Schmidt",
@@ -14,6 +15,7 @@
     },
     {
       "title": "Explaining First-Stage Decisions of Two-Stage Stochastic Programs: Modeling, Reformulations and Solution Methods",
+      "bibtex": "@misc{Belfer2026Explaining,\n  title = {Explaining First-Stage Decisions of Two-Stage Stochastic Programs: Modeling, Reformulations and Solution Methods},\n  author = {Adrien Belfer and Luce Brotcorne and Henri Lefebvre and Marius Roland},\n  year = {2026},\n  url = {https://optimization-online.org/?p=37829}\n}",
       "research-fields": ["uncertainty", "bilevel", "explainability"],
       "year": 2026,
       "authors": "Adrien Belfer, Luce Brotcorne, Marius Roland",
@@ -26,6 +28,7 @@
     },
     {
       "title": "Affine Decision Rules for Robust Optimization with Decision-Dependent Information Discovery",
+      "bibtex": "@misc{Karabas2026Affine,\n  title = {Affine Decision Rules for Robust Optimization with Decision-Dependent Information Discovery},\n  author = {Ugur Karabas and Henri Lefebvre and Michaël Poss},\n  year = {2026},\n  url = {https://optimization-online.org/?p=37224}\n}",
       "research-fields": ["uncertainty"],
       "year": 2026,
       "authors": "Ugur Karabas and Michaël Poss",
@@ -42,6 +45,7 @@
     },
     {
       "title": "On the Convergence of Column-and-Constraint Generation Algorithms in Two-Stage Robust Optimization",
+      "bibtex": "@misc{Lefebvre2026On,\n  title = {On the Convergence of Column-and-Constraint Generation Algorithms in Two-Stage Robust Optimization},\n  author = {Henri Lefebvre},\n  year = {2026},\n  url = {https://optimization-online.org/?p=37092}\n}",
       "research-fields": ["uncertainty"],
       "year": 2026,
       "preprints": [
@@ -53,6 +57,7 @@
     },
     {
       "title": "Calmness of the Solution-Set Mapping for Linear Bilevel and Pricing Problems",
+      "bibtex": "@misc{Lefebvre2026Calmness,\n  title = {Calmness of the Solution-Set Mapping for Linear Bilevel and Pricing Problems},\n  author = {Henri Lefebvre and Martin Schmidt and Anton Svensson and Johannes Thürauf},\n  year = {2026},\n  url = {https://optimization-online.org/?p=34969}\n}",
       "research-fields": ["bilevel"],
       "authors": "Martin Schmidt, Anton Svensson and Johannes Thürauf",
       "year": 2026,
@@ -65,6 +70,7 @@
     },
     {
       "title": "Robust Bilevel Optimization with a Wait-and-See Follower: A Column-and-Constraint Generation Approach",
+      "bibtex": "@misc{Lefebvre2026Robust,\n  title = {Robust Bilevel Optimization with a Wait-and-See Follower: A Column-and-Constraint Generation Approach},\n  author = {Henri Lefebvre and Johannes Thürauf},\n  year = {2026},\n  url = {https://optimization-online.org/?p=34583}\n}",
       "research-fields": ["uncertainty", "bilevel"],
       "authors": "Johannes Thürauf",
       "year": 2026,
@@ -77,6 +83,7 @@
     },
     {
       "title": "Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization",
+      "bibtex": "@misc{Lefebvre2026BranchandCut,\n  title = {Branch-and-Cut for Mixed-Integer Linear Decision-Dependent Robust Optimization},\n  author = {Henri Lefebvre and Martin Schmidt and Simon Stevens and Johannes Thürauf},\n  year = {2026},\n  url = {https://optimization-online.org/?p=33886}\n}",
       "research-fields": ["uncertainty"],
       "authors": "Martin Schmidt, Simon Stevens and Johannes Thürauf",
       "year": 2026,
@@ -326,6 +333,7 @@
     },
     {
       "title": "Adjustable Robust Optimization with Nonlinear Recourse",
+      "bibtex": "@article{Lefebvre2023Adjustable,\n  title = {Adjustable Robust Optimization with Nonlinear Recourse},\n  author = {Henri Lefebvre},\n  year = {2023},\n  journal = {4OR},\n  doi = {10.1007/s10288-023-00557-1}\n}",
       "research-fields": ["uncertainty"],
       "year": 2023,
       "doi": "10.1007/s10288-023-00557-1",

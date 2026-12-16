@@ -36,6 +36,23 @@
             </g>
         </svg>
     </div>
+    <div class="research-mobile-controls" hidden>
+        <label for="research-mobile-select">Explore a field or intersection</label>
+        <select id="research-mobile-select" aria-controls="research-results">
+            <option value="">Choose a research area</option>
+            <option value="uncertainty">Optimization under uncertainty</option>
+            <option value="bilevel">Bilevel optimization</option>
+            <option value="explainability">Explainability</option>
+            <option value="games">Game theory</option>
+            <option value="bilevel uncertainty">Uncertainty ∩ Bilevel</option>
+            <option value="explainability uncertainty">Uncertainty ∩ Explainability</option>
+            <option value="bilevel explainability">Bilevel ∩ Explainability</option>
+            <option value="bilevel explainability uncertainty">Uncertainty ∩ Bilevel ∩ Explainability</option>
+            <option value="games uncertainty">Uncertainty ∩ Game theory</option>
+            <option value="bilevel games">Bilevel ∩ Game theory</option>
+            <option value="bilevel games uncertainty">Uncertainty ∩ Bilevel ∩ Game theory</option>
+        </select>
+    </div>
     <p class="research-map-status" role="status" aria-live="polite" aria-atomic="true"></p>
     <section id="research-results" class="research-results" aria-labelledby="research-results-title" hidden>
         <h4 id="research-results-title"></h4>

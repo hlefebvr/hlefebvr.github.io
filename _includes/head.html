@@ -1,4 +1,23 @@
-<meta property="og:site_name" content="Henri Lefebvre, CNRS">
+{% assign meta_description = page.description | default: page.short %}
+{% unless meta_description %}{% capture meta_description %}{{ page.title }} — {{ site.description }}{% endcapture %}{% endunless %}
+{% assign meta_description = meta_description | strip_html | normalize_whitespace | truncate: 190 %}
+{% capture meta_title %}{% if page.title == 'Home' %}{{ site.title }}{% else %}{{ page.title }} — {{ site.title }}{% endif %}{% endcapture %}
+{% assign meta_image = '/assets/images/profile-min.png' %}
+{% if page.preview %}{% assign meta_image = '/assets/images/previews/' | append: page.preview %}{% endif %}
+{% if page.image %}{% assign meta_image = page.image %}{% endif %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta name="description" content="{{ meta_description | escape }}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ meta_title | strip | escape }}">
+<meta property="og:description" content="{{ meta_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:image" content="{{ meta_image | absolute_url }}">
+<meta property="og:image:alt" content="{% if page.preview %}{{ page.title | escape }}{% else %}Henri Lefebvre{% endif %}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ meta_title | strip | escape }}">
+<meta name="twitter:description" content="{{ meta_description | escape }}">
+<meta name="twitter:image" content="{{ meta_image | absolute_url }}">
 
 <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
 <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
@@ -6,7 +25,6 @@
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
 <script src="https://kit.fontawesome.com/8aa93d3718.js" crossorigin="anonymous"></script>
@@ -15,10 +33,11 @@
 <!-- jQuery -->
 <script src="https://code.jquery.com/jquery-3.6.1.slim.js" integrity="sha256-tXm+sa1uzsbFnbXt8GJqsgi2Tw+m4BLGDof6eUPjbtk=" crossorigin="anonymous"></script>
 
-<!-- HIGHLIGHT -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.1.2/styles/github.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.6.0/highlight.min.js"></script>
-<script>hljs.highlightAll();</script>
+{% if content contains '<pre' or content contains 'language-' %}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.6.0/styles/github.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.6.0/highlight.min.js"></script>
+{% endif %}
+<script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-F5PNGY8EVN"></script>
@@ -28,28 +47,4 @@
   gtag('js', new Date());
 
   gtag('config', 'G-F5PNGY8EVN');
-</script>
-
-<script>
-  $(document).ready(() => {
-    $('table').each(function() {
-        $(this).wrap('<div class="table-div" ></div>');
-    });
-  })
-</script>
-
-
-<script>
-  $(document).ready(function() {
-    var currentPath = window.location.pathname;
-
-    $('.nav-menu a').each(function() {
-      var linkPath = $(this).attr('href');
-
-      // Optional: Normalize trailing slashes for comparison
-      if (linkPath === currentPath || (linkPath == "/" && currentPath == "/index.html")) {
-        $(this).addClass('active');
-      }
-    });
-  });
 </script>

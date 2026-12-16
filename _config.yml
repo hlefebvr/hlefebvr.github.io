@@ -1,6 +1,8 @@
-url: "http://henrilefebvre.com/" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "/" # the subpath of your site, e.g. /blog
+url: "https://henrilefebvre.com" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /blog
 title: "Henri Lefebvre, CNRS" # the name of your site, e.g. ACME Corp.
 exclude:
   - renv
   - tests
+
+description: "Henri Lefebvre’s research in mathematical optimization, open-source solvers, publications, and teaching resources."

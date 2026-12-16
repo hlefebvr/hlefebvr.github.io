@@ -2,12 +2,13 @@
 {% assign years = include.articles | map: "year" | uniq | sort | reverse %}
 
 {% for year in years %}
+  <div class="publication-year">
   <h3 class="paper-year">{{ year }}</h3>
   <ol role="list" class="paper-group" start="{{ counter }}">
     {% for paper in include.articles %}
       {% if paper.year == year %}
         {% assign counter = counter | plus: 1 %}
-        <li>
+        <li data-fields="{{ paper.research-fields | join: ' ' }}" data-search="{{ paper.title | strip_html | escape }} {{ paper.authors | escape }} Henri Lefebvre {{ paper.year }}">
           <div class="paper-list">
             <div class="paper-title">{{ paper.title }}</div>
             <p class="paper-authors">
@@ -30,6 +31,10 @@
               {% endfor %}
             </div>
             {% endif %}
+            {% if paper.bibtex %}
+            <button type="button" class="copy-bibtex" hidden data-title="{{ paper.title | strip_html | escape }}">Copy BibTeX</button>
+            <textarea class="paper-bibtex" hidden>{{ paper.bibtex | escape }}</textarea>
+            {% endif %}
             {% if paper.comment %}<p class="paper-comment">{{ paper.comment }}</p>{% endif %}
           </div>
           {% for image in paper.images %}
@@ -42,4 +47,5 @@
       {% endif %}
     {% endfor %}
   </ol>
+  </div>
 {% endfor %}

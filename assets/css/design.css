@@ -1088,3 +1088,48 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
     #logo img, #contact i { transition: none; }
     #logo:hover img, #contact a:hover i { transform: none; }
 }
+
+/* Readable type and quieter supporting sections. */
+html, body { font-size: 16px; }
+#content { line-height: 1.65; }
+#content .paper-authors, #content .research-paper-meta { font-size: 0.88rem; }
+.paper-group > li, .supervised > ol > li { font-size: 0.95rem; }
+.software-eyebrow, .research-map-eyebrow, .education-meta, .education-label {
+    font-size: 0.8rem;
+    text-transform: none;
+    letter-spacing: 0.02em;
+}
+.funding-card { border: 0; border-bottom: 1px solid #e5ebf1; border-radius: 0; padding: 1.25rem 0; }
+.funding-logo { border: 0; background: transparent; }
+.education-card:not(.education-card-phd) { border: 0; border-bottom: 1px solid #e5ebf1; border-radius: 0; }
+.category-item { border: 0; border-bottom: 1px solid #e5ebf1; border-radius: 0; padding: 1.25rem 0; }
+.category-item-text { font-size: 0.95rem; }
+.publication-tools { margin-bottom: 2rem; }
+.publication-tools > label, .research-mobile-controls label { display: block; font-weight: 700; color: #243b53; margin-bottom: 0.5rem; }
+#publication-search, .research-mobile-controls select {
+    width: 100%; min-width: 0; padding: 0.75rem; border: 1px solid #cbd8e3;
+    border-radius: 0.6rem; background: #fff; color: #243b53; font: inherit;
+}
+.publication-fields { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; padding: 0; border: 0; }
+.publication-fields legend { font-size: 0.85rem; margin-bottom: 0.5rem; color: #60758a; }
+.publication-fields button, .copy-bibtex {
+    border: 1px solid #cbd8e3; border-radius: 0.5rem; background: white; color: #1f5c88;
+    padding: 0.5rem 0.75rem; min-height: 44px; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.publication-fields button[aria-pressed="true"] { background: #1f5c88; border-color: #1f5c88; color: white; }
+.publication-fields button:hover, .copy-bibtex:hover { border-color: #1f5c88; }
+.copy-bibtex { margin-top: 0.75rem; }
+.publication-status, .citation-status { color: #60758a; font-size: 0.85rem; }
+.citation-status:empty { display: none; }
+.paper-bibtex { width: 100%; min-height: 12rem; margin-top: 0.5rem; font-size: 0.85rem; }
+.publication-section h2 { margin: 2rem 0 1rem; color: #243b53; font-size: 1.25rem; }
+.publication-year .paper-year { margin: 1.5rem 0 0.6rem; color: #60758a; font-size: 0.95rem; }
+.paper-group > li[data-number]::before { content: attr(data-number); }
+.research-mobile-controls { display: none; margin-top: 1rem; }
+@container (max-width: 480px) {
+    .research-mobile-controls { display: block; }
+}
+@media (pointer: coarse) {
+    .research-mobile-controls { display: block; }
+}
+#content [hidden] { display: none !important; }
