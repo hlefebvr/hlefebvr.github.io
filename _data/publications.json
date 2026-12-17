@@ -1,6 +1,19 @@
 {
   "submitted-articles": [
     {
+      "title": "BEERS: A Bilevel Exact and Extensible Research Solver",
+      "bibtex": "@misc{Kleinert2026BEERS,\n  title = {{BEERS}: A Bilevel Exact and Extensible Research Solver},\n  author = {Thomas Kleinert and Henri Lefebvre and Martin Schmidt},\n  year = {2026},\n  eprint = {2612.26486},\n  archiveprefix = {arXiv},\n  primaryclass = {math.OC},\n  doi = {10.48550/arXiv.2612.26486}\n}",
+      "research-fields": ["bilevel"],
+      "year": 2026,
+      "authors": "Thomas Kleinert and Martin Schmidt",
+      "preprints": [
+        {
+          "title": "arXiv",
+          "link": "https://arxiv.org/abs/2612.26486"
+        }
+      ]
+    },
+    {
       "title": "Computing Tipping Points in Energy System Design via Bilevel Optimization",
       "bibtex": "@misc{Alker2026Computing,\n  title = {Computing Tipping Points in Energy System Design via Bilevel Optimization},\n  author = {Jonas Alker and Henri Lefebvre and Marc E. Pfetsch and Martin Schmidt},\n  year = {2026},\n  url = {https://arxiv.org/abs/2612.14759}\n}",
       "research-fields": ["bilevel"],
